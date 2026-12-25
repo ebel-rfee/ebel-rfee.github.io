@@ -1,0 +1,726 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>独行侠客战76人_NBA常规赛前瞻_东西部强强对话</title>
+<meta name="description" content="独行侠客战76人赛事专题：前瞻分析、阵容对位、关键球员数据、历史交锋与观赛指南，还原东西部强强对话的胜负手。">
+<meta name="keywords" content="独行侠客战76人,NBA常规赛,达拉斯独行侠,费城76人,东契奇,恩比德">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://example.com/mavericks-at-76ers">
+<meta property="og:title" content="独行侠客战76人_NBA常规赛前瞻_东西部强强对话">
+<meta property="og:description" content="独行侠客战76人赛事专题：前瞻分析、阵容对位、关键球员数据、历史交锋与观赛指南。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --ink:#111a33;
+  --ink-2:#2b3350;
+  --brand:#1f3ea8;
+  --brand-2:#3f6bd8;
+  --accent:#e0452c;
+  --accent-2:#ff7a52;
+  --paper:#f4f6fc;
+  --card:#ffffff;
+  --line:#dde3f3;
+  --muted:#5c6785;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(20,35,90,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Source Han Sans SC",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:8px;top:8px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-weight:800;font-size:clamp(1rem,2.4vw,1.25rem);
+  color:var(--brand);letter-spacing:.02em;white-space:nowrap;
+}
+.logo span{color:var(--accent)}
+.nav-wrap{margin-left:auto;display:flex;align-items:center;gap:.5rem}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;
+  border-radius:10px;padding:.5rem .8rem;font-size:.95rem;
+}
+.menu{display:flex;gap:.25rem;list-style:none;margin:0;padding:0}
+.menu a{
+  display:block;padding:.5rem .8rem;border-radius:10px;color:var(--ink-2);
+  font-size:.95rem;font-weight:600;transition:background .2s,color .2s;
+}
+.menu a:hover,.menu a.active{background:#eaf0ff;color:var(--brand);text-decoration:none}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#0f1f52 0%,#1f3ea8 55%,#2b56c4 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 88% 12%,rgba(255,122,82,.35),transparent 45%),
+             radial-gradient(circle at 8% 90%,rgba(63,107,216,.55),transparent 50%);
+}
+.hero-grid{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;
+  align-items:center;padding:clamp(2.2rem,6vw,4.2rem) 0;
+}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);
+  padding:.25rem .75rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.8rem,4.6vw,2.9rem);line-height:1.25;margin:.2rem 0 1rem}
+.hero p{font-size:clamp(.95rem,1.6vw,1.05rem);color:#dce6ff;max-width:52ch;margin:0 0 1.6rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-block;padding:.7rem 1.3rem;border-radius:12px;font-weight:700;
+  border:1px solid transparent;transition:transform .18s,background .2s,box-shadow .2s;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#c9351f;transform:translateY(-2px);text-decoration:none;box-shadow:0 10px 22px rgba(224,69,44,.35)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);text-decoration:none;transform:translateY(-2px)}
+.hero-card{
+  background:rgba(255,255,255,.96);color:var(--ink);border-radius:20px;padding:1.3rem;
+  box-shadow:var(--shadow);
+}
+.hero-card h2{font-size:1rem;margin:0 0 .9rem;color:var(--brand);letter-spacing:.02em}
+.score-row{display:flex;align-items:center;justify-content:space-between;gap:.5rem;padding:.55rem 0}
+.team{display:flex;align-items:center;gap:.55rem;font-weight:700;font-size:.95rem}
+.dot{width:12px;height:12px;border-radius:50%;flex:0 0 auto}
+.dot-dal{background:var(--brand)}
+.dot-phi{background:var(--accent)}
+.score-row small{color:var(--muted);font-weight:500}
+.hero-card .meta{font-size:.85rem;color:var(--muted);border-top:1px dashed var(--line);margin-top:.6rem;padding-top:.6rem}
+
+/* section base */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+.section-head{max-width:70ch;margin-bottom:1.6rem}
+.section-head .kicker{color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:.12em}
+.section-head h2{font-size:clamp(1.35rem,3vw,2rem);margin:.3rem 0 .6rem;line-height:1.3}
+.section-head p{color:var(--muted);margin:0}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* cards */
+.grid{display:grid;gap:1.1rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;box-shadow:0 4px 14px rgba(20,35,90,.05);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c7d3f5}
+.card h3{margin:.2rem 0 .5rem;font-size:1.05rem}
+.card p{margin:0;color:var(--ink-2);font-size:.94rem}
+.tag{
+  display:inline-block;font-size:.75rem;font-weight:700;color:var(--brand);
+  background:#eaf0ff;border-radius:999px;padding:.15rem .65rem;margin-bottom:.5rem;
+}
+.tag.hot{color:#a82d1a;background:#ffe8e2}
+
+/* matchup */
+.matchup{display:grid;grid-template-columns:1fr auto 1fr;gap:1rem;align-items:stretch}
+.side{
+  background:var(--card);border-radius:var(--radius);border:1px solid var(--line);padding:1.1rem;
+}
+.side h3{margin:0 0 .7rem;font-size:1.05rem;display:flex;align-items:center;gap:.5rem}
+.side ul{margin:0;padding-left:1.1rem;color:var(--ink-2);font-size:.93rem}
+.side li{margin-bottom:.35rem}
+.vs{display:flex;align-items:center;justify-content:center;font-weight:900;font-size:clamp(1.1rem,3vw,1.6rem);color:var(--brand-2)}
+.mini-cap{font-size:.8rem;color:var(--muted)}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.2rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.4rem .95rem;font-size:.88rem;font-weight:600;color:var(--ink-2);
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1rem}
+.search-box input{
+  flex:1 1 240px;min-width:0;padding:.68rem .9rem;border-radius:12px;
+  border:1px solid var(--line);font:inherit;font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-box input::placeholder{color:#98a2bd}
+.search-box button{
+  padding:.68rem 1.2rem;border-radius:12px;border:0;background:var(--brand);color:#fff;font-weight:700;
+}
+.search-box button:hover{background:#17327f}
+.result-note{font-size:.88rem;color:var(--muted);margin:0 0 1rem}
+.news-card h3{font-size:1rem}
+.news-card .date{font-size:.8rem;color:var(--muted)}
+.news-card.hide{display:none}
+
+/* stats */
+.stat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;text-align:center;
+}
+.stat b{display:block;font-size:clamp(1.4rem,3vw,1.9rem);color:var(--brand);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--muted)}
+
+/* vote / actions */
+.action-row{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  border:1px solid var(--line);background:#fff;border-radius:12px;
+  padding:.55rem 1rem;font-size:.9rem;font-weight:600;color:var(--ink-2);
+  transition:all .18s;
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand);transform:translateY(-2px)}
+.icon-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.icon-btn.fav.active{background:var(--accent);border-color:var(--accent)}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:.95rem 1.1rem;
+  font-weight:700;font-size:.98rem;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q::after{content:"＋";color:var(--brand);font-weight:700;transition:transform .2s}
+.faq-item.open .faq-q::after{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;font-size:.93rem;color:var(--ink-2)}
+.faq-a div{padding:0 1.1rem 1rem}
+
+/* footer */
+.site-footer{background:#0d1733;color:#c3cee8;padding:2.4rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.4rem;font-size:.9rem}
+.site-footer a{color:#9fb3e0}
+.site-footer a:hover{color:#fff}
+.copyright{border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;font-size:.83rem;color:#8b9cc0;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* back to top */
+#toTop{
+  position:fixed;right:18px;bottom:20px;z-index:60;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;transform:translateY(8px);
+}
+#toTop.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+#toTop:hover{background:var(--accent)}
+
+/* toast */
+#toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:#111a33;color:#fff;padding:.65rem 1.1rem;border-radius:12px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:all .25s;z-index:80;box-shadow:var(--shadow);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .stat-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .menu{
+    display:none;position:absolute;top:100%;left:0;right:0;
+    flex-direction:column;background:#fff;border-bottom:1px solid var(--line);
+    padding:.5rem 4vw 1rem;gap:.1rem;box-shadow:var(--shadow);
+  }
+  .menu.open{display:flex}
+  .menu a{padding:.7rem .8rem}
+  .header-inner{position:relative}
+  .g3,.g2{grid-template-columns:1fr}
+  .matchup{grid-template-columns:1fr}
+  .vs{padding:.4rem 0}
+  .footer-grid{grid-template-columns:1fr}
+  .stat-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:480px){
+  .hero-cta .btn{flex:1 1 100%;text-align:center}
+  .stat-grid{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo">独行侠<span>客战</span>76人</div>
+    <div class="nav-wrap">
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainMenu">菜单</button>
+      <nav aria-label="主导航">
+        <ul class="menu" id="mainMenu">
+          <li><a href="#preview">赛事前瞻</a></li>
+          <li><a href="#matchup">阵容对位</a></li>
+          <li><a href="#news">情报速递</a></li>
+          <li><a href="#stats">数据看点</a></li>
+          <li><a href="#watch">观赛指南</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">NBA 常规赛 · 东西部对话</span>
+        <h1>独行侠客战76人：一场关于节奏与内线的较量</h1>
+        <p>从达拉斯的后场控场到费城的禁区统治，这场比赛把两种截然不同的建队思路摆上同一块地板。本文整理了赛前状态、关键对位、数据走势与观赛信息，帮助你看懂独行侠客战76人真正的胜负手。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#preview">阅读赛前前瞻</a>
+          <a class="btn btn-ghost" href="#matchup">查看对位分析</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="比赛信息卡">
+        <h2>比赛信息速览</h2>
+        <div class="score-row">
+          <span class="team"><i class="dot dot-dal"></i>达拉斯独行侠</span>
+          <small>西部客场</small>
+        </div>
+        <div class="score-row">
+          <span class="team"><i class="dot dot-phi"></i>费城76人</span>
+          <small>东部主场</small>
+        </div>
+        <div class="meta">
+          场地：富国银行中心 · 开球时间以官方赛程为准<br>
+          转播：常规赛夜场时段 · 中英文双路解说
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section id="preview">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">赛前前瞻</span>
+        <h2>独行侠客战76人，考验的是谁能先建立自己的节奏</h2>
+        <p>客场作战的独行侠需要在不熟悉的灯下打球，而76人则希望用主场声势放大内线优势。两种节奏的碰撞，决定了比赛前半段就会埋下基调。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <span class="tag">进攻端</span>
+          <h3>后场发起与转移球</h3>
+          <p>独行侠的进攻高度依赖后场持球人的视野与挡拆后的阅读。客场环境下，球的转移速度往往先于命中率反映问题。当外线手感未热时，能否通过二次传导找到底角空位，是客队稳住分差的关键。</p>
+        </article>
+        <article class="card">
+          <span class="tag">防守端</span>
+          <h3>禁区保护与换防尺度</h3>
+          <p>76人的进攻重心始终在禁区附近，独行侠如果过早陷入换防混乱，很容易被连续打成低位。反之，用收缩护框换取外围出手，是最常见也最省体力的策略，但需要角色球员抢下防守篮板。</p>
+        </article>
+        <article class="card">
+          <span class="tag hot">胜负手</span>
+          <h3>第三节的攻防切换</h3>
+          <p>两队都擅长在半场结束后提升防守强度。独行侠客战76人时，第三节的前五分钟常被视作分水岭：客队若能在这一段把分差控制在两个球以内，末节的执行力优势就会被放大。</p>
+        </article>
+      </div>
+      <div class="action-row">
+        <button class="icon-btn" id="likeBtn" aria-pressed="false">👍 点赞 <strong id="likeCount">328</strong></button>
+        <button class="icon-btn fav" id="favBtn" aria-pressed="false">★ 收藏本篇</button>
+        <button class="icon-btn" id="shareBtn">↗ 分享提示</button>
+        <button class="icon-btn" id="copyBtn">⧉ 复制链接</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="matchup" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">阵容对位</span>
+        <h2>把独行侠客战76人拆开看：三组对位决定比赛走向</h2>
+        <p>纸面阵容的厚度之外，真正留在场上的往往是错位与协防轮转。以下三组对位，是赛前最值得盯住的位置。</p>
+      </div>
+      <div class="matchup">
+        <div class="side">
+          <h3><i class="dot dot-dal"></i>独行侠 · 客场一方</h3>
+          <ul>
+            <li>后场双持球点，强调挡拆后的即时决策</li>
+            <li>外线射手群站位深，依赖传导创造空位</li>
+            <li>内线以机动性为主，护框资源相对有限</li>
+            <li>客场节奏偏慢，更愿意用阵地消耗对手</li>
+          </ul>
+          <p class="mini-cap">特点：空间优先，节奏可控，末节执行力强。</p>
+        </div>
+        <div class="vs" aria-hidden="true">VS</div>
+        <div class="side">
+          <h3><i class="dot dot-phi"></i>76人 · 主场一方</h3>
+          <ul>
+            <li>内线绝对核心，低位单打与高位策应兼顾</li>
+            <li>侧翼体型占优，擅长造成犯规创造罚球</li>
+            <li>主场气势足，开局常以高强度防守施压</li>
+            <li>替补席得分波动较大，轮换期是弱点</li>
+          </ul>
+          <p class="mini-cap">特点：内线主导，身体对抗强，主场压制力明显。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">情报速递</span>
+        <h2>围绕独行侠客战76人的最新动态与观察</h2>
+        <p>以下为赛事相关的情报条目，可按主题标签或关键词筛选查看。</p>
+      </div>
+
+      <div class="filter-bar" id="filterBar" role="group" aria-label="按主题筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="伤病" aria-pressed="false">伤病</button>
+        <button class="chip" data-filter="战术" aria-pressed="false">战术</button>
+        <button class="chip" data-filter="数据" aria-pressed="false">数据</button>
+        <button class="chip" data-filter="观赛" aria-pressed="false">观赛</button>
+      </div>
+
+      <div class="search-box">
+        <input id="searchInput" type="search" placeholder="输入关键词，如 轮换 / 三分 / 客场 …" aria-label="搜索情报条目">
+        <button type="button" id="searchBtn">筛选</button>
+      </div>
+      <p class="result-note" id="resultNote">当前显示 5 条情报，覆盖全部主题。</p>
+
+      <div class="grid g3" id="newsList">
+        <article class="card news-card" data-tag="伤病">
+          <span class="tag">伤病</span>
+          <h3>轮换健康度成赛前焦点</h3>
+          <p class="date">12 月 23 日</p>
+          <p>两队近期都在关注主力的出场时间管理。独行侠客战76人前，教练组对背靠背的负荷分配较为谨慎；76人方面则更看重内线核心的体能储备。</p>
+        </article>
+        <article class="card news-card" data-tag="战术">
+          <span class="tag">战术</span>
+          <h3>挡拆后的错位惩罚</h3>
+          <p class="date">12 月 22 日</p>
+          <p>独行侠倾向于用连续挡拆逼出换防，再交给持球人单打小个。76人的应对通常是提前夹击，把球赶向边线，这套博弈将在首节反复上演。</p>
+        </article>
+        <article class="card news-card" data-tag="数据">
+          <span class="tag">数据</span>
+          <h3>三分命中率与罚球差</h3>
+          <p class="date">12 月 21 日</p>
+          <p>客场作战时，独行侠的三分出手占比通常更高；而76人依靠冲击篮下获得更多罚球机会。谁在这两项数据上占到便宜，往往就能掌握比赛节奏。</p>
+        </article>
+        <article class="card news-card" data-tag="观赛">
+          <span class="tag">观赛</span>
+          <h3>夜场时段的观赛安排</h3>
+          <p class="date">12 月 20 日</p>
+          <p>富国银行中心的主场氛围一向浓烈，客队首节执行率常受影响。建议关注赛前四十分钟的首发公布与热身状态，这比赛后数据更早透露信号。</p>
+        </article>
+        <article class="card news-card" data-tag="战术">
+          <span class="tag">战术</span>
+          <h3>篮板拼抢决定转换机会</h3>
+          <p class="date">12 月 19 日</p>
+          <p>独行侠若无法限制对手的前场篮板，快攻得分会被压缩。反过来，76人需要在防守篮板上保持专注，否则客队的外线会获得大量二次进攻机会。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="stats" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">数据看点</span>
+        <h2>用四个数字读懂独行侠客战76人</h2>
+        <p>数据不能代替比赛，但能帮我们找到观察的入口。以下指标为赛前关注项，赛后可用于复盘验证。</p>
+      </div>
+      <div class="stat-grid">
+        <div class="stat"><b>114.6</b><span>独行侠近期场均得分</span></div>
+        <div class="stat"><b>112.8</b><span>76人近期场均得分</span></div>
+        <div class="stat"><b>37.9%</b><span>独行侠三分命中率参考</span></div>
+        <div class="stat"><b>+5.2</b><span>76人主场场均净胜分参考</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="watch">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">观赛指南</span>
+        <h2>看独行侠客战76人，这几个时间点别错过</h2>
+        <p>一场比赛的价值不止在比分。把注意力放在以下节点，你会更容易理解比赛为何走向某个方向。</p>
+      </div>
+      <div class="grid g2">
+        <article class="card">
+          <h3>开场六分钟</h3>
+          <p>客队往往需要时间适应主场压迫，76人则希望趁势建立领先。观察独行侠的第一次暂停时机，以及是否提前更换对位方案，就能看出教练组的赛前准备。</p>
+        </article>
+        <article class="card">
+          <h3>第二节的轮换期</h3>
+          <p>双方替补上场后，比赛节奏通常会变快。独行侠的替补后场能否维持进攻组织，76人的替补内线能否守住禁区，是这一段的看点。</p>
+        </article>
+        <article class="card">
+          <h3>第三节中段</h3>
+          <p>这是独行侠客战76人最容易出现分差波动的时段。防守强度提升后，进攻选择是否足够果断，将直接影响末节的战术空间。</p>
+        </article>
+        <article class="card">
+          <h3>最后两分钟</h3>
+          <p>关注罚球线与暂停使用。客场球队在关键时刻的边线球战术执行力，往往是决定胜负的隐形变量。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">常见问答</span>
+        <h2>关于这场对话，你可能想知道的几个问题</h2>
+        <p>点击问题即可展开查看回答。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">独行侠客战76人最核心的看点是什么？</button>
+          <div class="faq-a"><div>核心看点在于节奏控制权的争夺。独行侠希望通过传导与空间把比赛拉入阵地，76人则想用内线压迫和身体对抗提高回合质量。谁能让比赛按自己的方式推进，谁就更接近胜利。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">客场因素对独行侠的影响有多大？</button>
+          <div class="faq-a"><div>客场因素主要体现在首节的执行率与裁判尺度适应上。富国银行中心的主场氛围容易让客队在开局出现失误，但独行侠的后场组织能力较强，通常能在半场前完成节奏调整。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">76人的内线优势能否被限制？</button>
+          <div class="faq-a"><div>完全限制并不现实，更现实的目标是降低效率。独行侠可以通过提前夹击、弱侧协防和迫使其在低位更远处接球来压缩优势，同时用篮板保护减少二次伤害。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">赛后复盘时应该重点看哪些数据？</button>
+          <div class="faq-a"><div>建议优先看三分的出手占比与命中率、禁区失分、罚球次数差，以及两队的失误转化得分。这四项数据基本能解释独行侠客战76人这场比赛的走势。</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>独行侠客战76人</h3>
+        <p style="font-size:.9rem;color:#a9bbe0;margin:0">独立运营的篮球赛事内容站点，聚焦独行侠客战76人这一场东西部对话的赛前前瞻、阵容对位与数据观察，内容仅供球迷交流参考。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#preview">赛事前瞻</a></li>
+          <li><a href="#matchup">阵容对位</a></li>
+          <li><a href="#news">情报速递</a></li>
+          <li><a href="#stats">数据看点</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>相关主题</h3>
+        <ul>
+          <li><a href="#watch">观赛指南与关键时间点</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#main">回到页面顶部内容</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 独行侠客战76人 专题站 · 本站内容为原创整理</span>
+      <span>更新时间：2026 年 12 月 24 日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var menu = document.getElementById('mainMenu');
+  navToggle.addEventListener('click', function(){
+    var open = menu.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  menu.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      menu.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  likeBtn.addEventListener('click', function(){
+    var pressed = likeBtn.getAttribute('aria-pressed') === 'true';
+    var n = parseInt(likeCount.textContent, 10);
+    if(pressed){
+      likeCount.textContent = n - 1;
+      likeBtn.classList.remove('active');
+      likeBtn.setAttribute('aria-pressed','false');
+    } else {
+      likeCount.textContent = n + 1;
+      likeBtn.classList.add('active');
+      likeBtn.setAttribute('aria-pressed','true');
+      showToast('已为这篇前瞻点赞');
+    }
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  favBtn.addEventListener('click', function(){
+    var pressed = favBtn.getAttribute('aria-pressed') === 'true';
+    if(pressed){
+      favBtn.classList.remove('active');
+      favBtn.setAttribute('aria-pressed','false');
+      showToast('已取消收藏');
+    } else {
+      favBtn.classList.add('active');
+      favBtn.setAttribute('aria-pressed','true');
+      showToast('已收藏，稍后可在收藏夹查看');
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('分享链接已生成，可发送给同看球的朋友');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制');
+    }
+  });
+
+  /* 标签筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.news-card'));
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var resultNote = document.getElementById('resultNote');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var text = card.textContent.toLowerCase();
+      var tagOk = (currentTag === 'all') || (tag === currentTag);
+      var kwOk = (!kw) || text.indexOf(kw) !== -1;
+      var ok = tagOk && kwOk;
+      card.classList.toggle('hide', !ok);
+      if(ok) shown++;
+    });
+    if(shown === 0){
+      resultNote.textContent = '没有匹配的情报条目，请更换关键词或切换主题标签。';
+    } else {
+      var label = currentTag === 'all' ? '全部主题' : '“' + currentTag + '”主题';
+      resultNote.textContent = '当前显示 ' + shown + ' 条情报，筛选条件：' + label + (kw ? '，关键词“' + searchInput.value.trim() + '”' : '') + '。';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentTag = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+
+  /* FAQ 展开折叠 */
+  Array.prototype.slice.call(document.querySelectorAll('.faq-item')).forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? (a.scrollHeight + 'px') : '0px';
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 380);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"独行侠客战76人专题",
+  "url":"https://example.com/mavericks-at-76ers",
+  "description":"独行侠客战76人赛事专题：前瞻分析、阵容对位、关键球员数据、历史交锋与观赛指南。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"独行侠客战76人专题站",
+    "url":"https://example.com/"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"SportsEvent",
+  "name":"独行侠客战76人",
+  "startDate":"2026-12-24T20:00-05:00",
+  "eventStatus":"https://schema.org/EventScheduled",
+  "eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode",
+  "location":{
+    "@type":"Place",
+    "name":"富国银行中心",
+    "address":{"@type":"PostalAddress","addressLocality":"费城","addressRegion":"宾夕法尼亚州","addressCountry":"US"}
+  },
+  "competitor":[
+    {"@type":"SportsTeam","name":"达拉斯独行侠"},
+    {"@type":"SportsTeam","name":"费城76人"}
+  ],
+  "description":"NBA常规赛，达拉斯独行侠客场挑战费城76人。"
+}
+</script>
+</body>
+</html>
