@@ -1,0 +1,831 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>在线直播视频软件_高清低延迟推流工具_多端互动直播平台</title>
+<meta name="description" content="在线直播视频软件专注高清低延迟直播推流，支持多端开播、弹幕互动、录制回放与数据看板，为品牌与个人提供稳定直播服务。">
+<meta name="keywords" content="在线直播视频软件,直播推流工具,多端互动直播,低延迟直播">
+<link rel="canonical" href="https://www.livecastpro.cn/">
+<meta name="theme-color" content="#0f2c4c">
+<meta property="og:title" content="在线直播视频软件_高清低延迟推流工具_多端互动直播平台">
+<meta property="og:description" content="在线直播视频软件，支持多端开播、弹幕互动、录制回放与数据看板，稳定承载高并发直播场景。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.livecastpro.cn/#org",
+      "name": "LiveCastPro 在线直播视频软件",
+      "url": "https://www.livecastpro.cn/",
+      "logo": "https://www.livecastpro.cn/logo.png",
+      "description": "在线直播视频软件及直播推流工具服务商，提供多端互动直播与低延迟直播能力。",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+86-400-800-2026",
+        "contactType": "customer service",
+        "areaServed": "CN"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.livecastpro.cn/#site",
+      "url": "https://www.livecastpro.cn/",
+      "name": "在线直播视频软件",
+      "inLanguage": "zh-CN",
+      "publisher": {"@id": "https://www.livecastpro.cn/#org"}
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#0f4c81;
+  --brand-2:#1b7fd4;
+  --brand-3:#2fc0c6;
+  --accent:#ff8a3d;
+  --ink:#16202b;
+  --ink-2:#3c4a58;
+  --muted:#6a7a8a;
+  --line:#dde6ef;
+  --bg:#f4f8fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(15,76,129,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand-3);outline-offset:2px;border-radius:6px}
+.container{width:min(1180px,92vw);margin:0 auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.15rem;color:var(--brand);letter-spacing:.5px}
+.logo-mark{
+  width:38px;height:38px;border-radius:12px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2) 55%,var(--brand-3));
+  display:grid;place-items:center;color:#fff;font-size:.78rem;font-weight:700;
+  box-shadow:0 6px 16px rgba(27,127,212,.35);
+}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:.9rem;min-width:64px;
+}
+.main-nav ul{display:flex;gap:1.6rem;list-style:none;margin:0;padding:0;font-size:.95rem;color:var(--ink-2)}
+.main-nav a{position:relative;padding:.25rem 0;transition:color .2s}
+.main-nav a::after{
+  content:"";position:absolute;left:0;bottom:-2px;width:0;height:2px;
+  background:var(--brand-2);transition:width .25s;
+}
+.main-nav a:hover,.main-nav a:focus{color:var(--brand)}
+.main-nav a:hover::after,.main-nav a:focus::after{width:100%}
+.header-cta{
+  display:inline-flex;align-items:center;gap:.4rem;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;padding:.55rem 1.1rem;border-radius:999px;font-size:.9rem;font-weight:600;
+  transition:transform .2s,box-shadow .2s;box-shadow:0 6px 18px rgba(27,127,212,.3);
+}
+.header-cta:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(27,127,212,.4)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#0c2f52 0%,#0f4c81 45%,#1668b3 100%);
+  color:#fff;padding:5.2rem 0 4rem;
+}
+.hero::before,.hero::after{
+  content:"";position:absolute;border-radius:50%;filter:blur(10px);opacity:.28;
+}
+.hero::before{width:520px;height:520px;background:var(--brand-3);top:-220px;right:-140px}
+.hero::after{width:380px;height:380px;background:var(--accent);bottom:-200px;left:-120px;opacity:.18}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:3rem;align-items:center}
+.hero-tag{
+  display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.3rem .85rem;border-radius:999px;font-size:.83rem;letter-spacing:.5px;margin-bottom:1.1rem;
+}
+.hero h1{font-size:clamp(1.85rem,3.6vw,2.85rem);line-height:1.28;margin:0 0 1rem;font-weight:800}
+.hero h1 em{font-style:normal;color:#8ff0e8}
+.hero p{color:rgba(255,255,255,.86);font-size:1.02rem;margin:0 0 1.8rem;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.9rem;margin-bottom:2rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  border-radius:999px;padding:.72rem 1.6rem;font-weight:600;font-size:.95rem;border:0;
+  transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--accent),#ff6b2c);color:#fff;box-shadow:0 8px 22px rgba(255,107,44,.36)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(255,107,44,.46)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.22)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:2.2rem;list-style:none;padding:0;margin:0}
+.hero-stats b{display:block;font-size:1.5rem;color:#8ff0e8;line-height:1.2}
+.hero-stats span{font-size:.82rem;color:rgba(255,255,255,.72)}
+.hero-visual{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);
+  border-radius:22px;padding:.9rem;backdrop-filter:blur(6px);
+}
+.hero-visual img{border-radius:16px}
+.hero-visual figcaption{font-size:.8rem;color:rgba(255,255,255,.7);padding:.6rem .3rem 0}
+
+/* Section common */
+section{padding:4.2rem 0}
+.section-head{max-width:56em;margin-bottom:2.4rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:1.6px;
+  color:var(--brand-2);text-transform:uppercase;margin-bottom:.6rem;
+}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,2rem);margin:0 0 .7rem;line-height:1.35}
+.section-head p{color:var(--muted);margin:0;font-size:.98rem}
+
+/* Feature grid */
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.3rem}
+.feature-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.feature-card:hover,.feature-card:focus-within{transform:translateY(-5px);border-color:#b8d7f2;box-shadow:0 16px 36px rgba(15,76,129,.13)}
+.feature-icon{
+  width:46px;height:46px;border-radius:14px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#e6f2fd,#d6f5f4);color:var(--brand);font-weight:800;font-size:.9rem;margin-bottom:.9rem;
+}
+.feature-card h3{margin:0 0 .5rem;font-size:1.05rem}
+.feature-card p{margin:0;color:var(--ink-2);font-size:.92rem}
+
+/* Products with filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.42rem 1rem;font-size:.88rem;color:var(--ink-2);transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active,.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-row{display:flex;gap:.7rem;margin-bottom:1.4rem;flex-wrap:wrap}
+.search-row input{
+  flex:1 1 260px;min-width:0;padding:.7rem 1rem;border-radius:12px;border:1px solid var(--line);
+  background:#fff;color:var(--ink);font-size:.95rem;
+}
+.search-row input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(27,127,212,.15)}
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1.4rem}
+.product{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;
+}
+.product:hover{transform:translateY(-6px);box-shadow:0 18px 38px rgba(15,76,129,.14)}
+.product-media{position:relative;background:#e9f1f9}
+.product-media img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.product-badge{
+  position:absolute;top:.8rem;left:.8rem;background:var(--brand);color:#fff;
+  font-size:.75rem;padding:.22rem .65rem;border-radius:999px;
+}
+.product-body{padding:1.2rem 1.25rem 1.4rem;display:flex;flex-direction:column;gap:.6rem;flex:1}
+.product-body h3{margin:0;font-size:1.06rem}
+.product-meta{display:flex;gap:.4rem;flex-wrap:wrap;margin:0;padding:0;list-style:none}
+.product-meta li{font-size:.76rem;color:var(--brand);background:#e9f3fc;border-radius:6px;padding:.15rem .55rem}
+.product-body p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.product-foot{display:flex;align-items:center;gap:.7rem;margin-top:auto;padding-top:.6rem}
+.like-btn,.fav-btn,.copy-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.35rem .8rem;
+  font-size:.83rem;color:var(--ink-2);transition:all .2s;
+}
+.like-btn:hover,.fav-btn:hover,.copy-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.like-btn.liked{background:#ffe9dd;border-color:#ffb890;color:#c2521c}
+.fav-btn.faved{background:#e6f7f6;border-color:#93dedc;color:#0b7d82}
+.empty-tip{display:none;text-align:center;color:var(--muted);padding:2rem 0;font-size:.95rem}
+.empty-tip.show{display:block}
+
+/* Workflow timeline */
+.flow{background:#fff}
+.timeline{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;list-style:none;margin:0;padding:0}
+.timeline::before{
+  content:"";position:absolute;top:26px;left:6%;right:6%;height:2px;
+  background:linear-gradient(90deg,var(--brand),var(--brand-3));opacity:.35;
+}
+.timeline li{position:relative;background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1.2rem 1.2rem}
+.step-num{
+  width:52px;height:52px;border-radius:50%;display:grid;place-items:center;margin:0 auto .9rem;
+  background:#fff;border:2px solid var(--brand-2);color:var(--brand);font-weight:800;
+  position:relative;z-index:1;
+}
+.timeline h3{margin:0 0 .45rem;font-size:1rem;text-align:center}
+.timeline p{margin:0;font-size:.88rem;color:var(--ink-2);text-align:center}
+
+/* Scenario / news */
+.news-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.3rem;list-style:none;padding:0;margin:0}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand-3);
+  border-radius:12px;padding:1.2rem 1.3rem;transition:box-shadow .25s,transform .25s;
+}
+.news-item:hover{box-shadow:0 14px 30px rgba(15,76,129,.1);transform:translateY(-3px)}
+.news-item time{display:block;font-size:.78rem;color:var(--muted);margin-bottom:.35rem}
+.news-item h3{margin:0 0 .5rem;font-size:1rem}
+.news-item p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* FAQ */
+.faq{background:#fff}
+.faq-list{max-width:60em;margin:0 auto;display:flex;flex-direction:column;gap:.8rem}
+.faq-item{border:1px solid var(--line);border-radius:12px;background:var(--bg);overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  font-size:.97rem;font-weight:600;color:var(--ink);
+}
+.faq-q .q-icon{transition:transform .25s;color:var(--brand-2);font-size:1.1rem;line-height:1}
+.faq-item.open .faq-q .q-icon{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;color:var(--ink-2);font-size:.92rem}
+.faq-item.open .faq-a{display:block}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(135deg,#0f4c81,#1b7fd4 60%,#2fc0c6);
+  color:#fff;border-radius:24px;padding:2.8rem;text-align:center;
+  box-shadow:0 20px 44px rgba(15,76,129,.25);
+}
+.cta-band h2{margin:0 0 .8rem;font-size:clamp(1.35rem,2.5vw,1.9rem)}
+.cta-band p{margin:0 auto 1.6rem;max-width:44em;color:rgba(255,255,255,.88);font-size:.97rem}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.9rem;justify-content:center}
+.btn-light{background:#fff;color:var(--brand);box-shadow:0 8px 20px rgba(0,0,0,.15)}
+.btn-light:hover{transform:translateY(-2px)}
+
+/* Footer */
+.site-footer{background:#102a44;color:#c6d6e5;padding:3.2rem 0 1.6rem;margin-top:4rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;margin-bottom:2.2rem}
+.footer-brand .logo{color:#fff}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .9rem;letter-spacing:.6px}
+.site-footer ul{list-style:none;margin:0;padding:0;font-size:.88rem;display:flex;flex-direction:column;gap:.5rem}
+.site-footer a:hover{color:#8ff0e8}
+.site-footer p{font-size:.86rem;color:#9db3c7;margin:.7rem 0 0}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);padding-top:1.2rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.8rem;color:#8ea5ba;
+}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#102a44;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:99;
+  box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;display:none;place-items:center;
+  box-shadow:0 8px 20px rgba(15,76,129,.35);z-index:60;
+}
+.to-top.show{display:grid}
+.to-top:hover{background:var(--brand-2)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2.2rem}
+  .timeline{grid-template-columns:repeat(2,1fr)}
+  .timeline::before{display:none}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .hero{padding:4rem 0 3.2rem}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;justify-content:center}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 0 .9rem;box-shadow:0 14px 26px rgba(15,76,129,.1);
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.2rem;padding:0 1.2rem}
+  .main-nav a{display:block;padding:.6rem 0;border-bottom:1px solid #f0f5fa}
+  .header-cta{display:none}
+  section{padding:3rem 0}
+  .hero-stats{gap:1.4rem}
+  .timeline{grid-template-columns:1fr}
+  .cta-band{padding:2rem 1.4rem}
+  .footer-grid{grid-template-columns:1fr;gap:1.6rem}
+}
+@media (max-width:480px){
+  .hero h1{font-size:1.65rem}
+  .hero-actions .btn{width:100%}
+  .chip{font-size:.8rem;padding:.36rem .8rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="在线直播视频软件 首页">
+      <span class="logo-mark" aria-hidden="true">LC</span>
+      <span>在线直播视频软件</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#features">核心能力</a></li>
+        <li><a href="#products">方案产品</a></li>
+        <li><a href="#flow">开播流程</a></li>
+        <li><a href="#news">行业动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <a class="header-cta" href="#cta">预约演示</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-tag">高清低延迟 · 多端互动直播</span>
+        <h1 id="heroTitle">在线直播视频软件，让每一场直播<em>稳定、清晰、有人气</em></h1>
+        <p>它把采集、编码、推流、分发与互动塞进同一套工作台：专业摄像机与手机同步接入，观众端秒开播放，弹幕、连麦、商品挂载与录制回放随开随用，适合品牌发布会、电商带货、在线课堂与赛事转播。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#products">查看直播方案</a>
+          <a class="btn btn-ghost" href="#flow">了解开播流程</a>
+        </div>
+        <ul class="hero-stats">
+          <li><b>0.8s</b><span>端到端平均延迟</span></li>
+          <li><b>99.95%</b><span>推流成功率</span></li>
+          <li><b>12</b><span>终端档位适配</span></li>
+        </ul>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=900&q=70" alt="在线直播视频软件推流控制台与多路视频预览界面" width="900" height="600" loading="eager">
+        <figcaption>多路信号同屏监看，导播切换与字幕包装在一个界面完成。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="features" aria-labelledby="featureTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Core Capabilities</span>
+        <h2 id="featureTitle">在线直播视频软件必须具备的六项硬能力</h2>
+        <p>直播翻车往往不是画面问题，而是网络抖动、编码参数与并发承载同时失控。以下能力覆盖从开播前检查到播后复盘的关键环节。</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">AV</div>
+          <h3>自适应码率推流</h3>
+          <p>根据上行带宽实时调整分辨率与码率，网络波动时优先保画面连续，避免观众端反复缓冲。</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">低</div>
+          <h3>低延迟直播分发</h3>
+          <p>边缘节点就近接入，弱网环境下自动切换线路，连麦互动与讲解同步几乎无感。</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">互</div>
+          <h3>多人互动场景</h3>
+          <p>支持弹幕、连麦、举手、竞猜与红包雨，观众从旁观者变成参与者，停留时长自然拉长。</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">录</div>
+          <h3>云端录制与回放</h3>
+          <p>直播同时生成多清晰度回放文件，自动切片、加字幕，直接用于二次传播与课程归档。</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">数</div>
+          <h3>数据看板与复盘</h3>
+          <p>在线人数、卡顿率、互动密度与转化路径一屏呈现，播后十分钟即可拿到复盘报告。</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">安</div>
+          <h3>内容安全与审核</h3>
+          <p>画面与评论双通道审核，敏感词拦截与人工复核并行，满足合规直播的基本要求。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="products" aria-labelledby="productTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Solutions</span>
+        <h2 id="productTitle">按业务选择直播方案</h2>
+        <p>不同场景对延迟、画质与互动的侧重点不同。下面列出五类常见方案，可按关键词筛选，也可直接搜索。</p>
+      </div>
+
+      <div class="search-row">
+        <label for="productSearch" class="sr-only" style="position:absolute;left:-9999px;">搜索直播方案</label>
+        <input id="productSearch" type="search" placeholder="输入关键词，如 电商、课堂、发布会" autocomplete="off">
+        <button class="btn" type="button" id="resetFilter" style="background:#fff;border:1px solid var(--line);color:var(--brand);">重置筛选</button>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="方案分类筛选">
+        <button class="chip active" type="button" data-filter="all" aria-pressed="true">全部方案</button>
+        <button class="chip" type="button" data-filter="电商" aria-pressed="false">电商带货</button>
+        <button class="chip" type="button" data-filter="课堂" aria-pressed="false">在线课堂</button>
+        <button class="chip" type="button" data-filter="发布" aria-pressed="false">品牌发布</button>
+        <button class="chip" type="button" data-filter="赛事" aria-pressed="false">赛事转播</button>
+      </div>
+
+      <div class="card-grid" id="cardGrid">
+        <article class="product" data-tags="电商 带货 互动">
+          <div class="product-media">
+            <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=700&q=70" alt="在线直播视频软件电商带货直播场景，主播在镜头前展示商品" width="700" height="440" loading="lazy">
+            <span class="product-badge">电商带货</span>
+          </div>
+          <div class="product-body">
+            <h3>带货直播工作站</h3>
+            <ul class="product-meta"><li>商品挂载</li><li>优惠券</li><li>连麦砍价</li></ul>
+            <p>主播端一键上架商品链接，讲解与下单同步，实时查看每分钟成交与停留数据。</p>
+            <div class="product-foot">
+              <button class="like-btn" type="button" data-count="128">赞 128</button>
+              <button class="fav-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-tags="课堂 教育 在线">
+          <div class="product-media">
+            <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=700&q=70" alt="在线直播视频软件支持的线上课堂，讲师在白板前授课" width="700" height="440" loading="lazy">
+            <span class="product-badge">在线课堂</span>
+          </div>
+          <div class="product-body">
+            <h3>互动课堂直播版</h3>
+            <ul class="product-meta"><li>电子白板</li><li>举手提问</li><li>随堂测验</li></ul>
+            <p>讲师共享课件与白板，学生举手连麦答题，直播结束自动生成可回看课程包。</p>
+            <div class="product-foot">
+              <button class="like-btn" type="button" data-count="96">赞 96</button>
+              <button class="fav-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-tags="发布 品牌 活动">
+          <div class="product-media">
+            <img src="https://images.unsplash.com/photo-1505373877841-8d25f7d46678?auto=format&fit=crop&w=700&q=70" alt="品牌发布会直播现场，多机位推流画面切换" width="700" height="440" loading="lazy">
+            <span class="product-badge">品牌发布</span>
+          </div>
+          <div class="product-body">
+            <h3>多机位发布会导播台</h3>
+            <ul class="product-meta"><li>多路切换</li><li>虚拟演播</li><li>字幕包装</li></ul>
+            <p>三机位以上同步接入，切换台与提词器联动，支持品牌角标与片头动画预置。</p>
+            <div class="product-foot">
+              <button class="like-btn" type="button" data-count="214">赞 214</button>
+              <button class="fav-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-tags="赛事 转播 体育">
+          <div class="product-media">
+            <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=700&q=70" alt="在线直播视频软件赛事转播界面，跑道上的运动员画面" width="700" height="440" loading="lazy">
+            <span class="product-badge">赛事转播</span>
+          </div>
+          <div class="product-body">
+            <h3>低延迟赛事转播引擎</h3>
+            <ul class="product-meta"><li>比分叠加</li><li>慢动作回放</li><li>多解说轨</li></ul>
+            <p>面向业余联赛与校园赛事的轻量化转播，支持比分板叠加与多语言解说音轨切换。</p>
+            <div class="product-foot">
+              <button class="like-btn" type="button" data-count="167">赞 167</button>
+              <button class="fav-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-tags="电商 连麦 带货">
+          <div class="product-media">
+            <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=700&q=70" alt="直播团队在控制台前协同操作在线直播视频软件" width="700" height="440" loading="lazy">
+            <span class="product-badge">团队协作</span>
+          </div>
+          <div class="product-body">
+            <h3>团队协作开播版</h3>
+            <ul class="product-meta"><li>多人分工</li><li>权限管理</li><li>一键巡场</li></ul>
+            <p>导播、场控、客服分角色登录同一场直播，评论审核与商品上下架由不同成员分别处理。</p>
+            <div class="product-foot">
+              <button class="like-btn" type="button" data-count="73">赞 73</button>
+              <button class="fav-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有匹配的方案，换个关键词试试，或重置筛选查看全部。</p>
+    </div>
+  </section>
+
+  <section id="flow" class="flow" aria-labelledby="flowTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">How It Works</span>
+        <h2 id="flowTitle">四步完成一场直播</h2>
+        <p>从设备检测到播后复盘，流程被压缩成四个可检查的节点，新手第一次开播也能按顺序走完。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <div class="step-num">01</div>
+          <h3>设备检测</h3>
+          <p>软件自动识别摄像头、麦克风与编码能力，给出清晰度与码率的推荐档位。</p>
+        </li>
+        <li>
+          <div class="step-num">02</div>
+          <h3>场景搭建</h3>
+          <p>拖入视频源、图片、字幕与商品贴片，保存为可复用模板，下次开播直接调用。</p>
+        </li>
+        <li>
+          <div class="step-num">03</div>
+          <h3>开播推流</h3>
+          <p>一键推送到分发节点，自动生成链接与二维码，观众端秒开进入直播间。</p>
+        </li>
+        <li>
+          <div class="step-num">04</div>
+          <h3>复盘归档</h3>
+          <p>直播结束生成回放与数据报告，标出高峰与流失节点，便于下一次优化。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Industry Notes</span>
+        <h2 id="newsTitle">直播行业近期观察</h2>
+        <p>与在线直播视频软件相关的设备、场景与合规动向，整理成便于快速阅读的短篇记录。</p>
+      </div>
+      <ul class="news-list">
+        <li class="news-item">
+          <time datetime="2026-12-18">2026年12月18日</time>
+          <h3>移动端上行带宽提升带动「手机单机直播」升温</h3>
+          <p>随着基站上行能力改善，越来越多中小品牌放弃笨重的推流机，直接用手机加外置麦完成整场直播。</p>
+        </li>
+        <li class="news-item">
+          <time datetime="2026-12-09">2026年12月9日</time>
+          <h3>直播回放成为课程与庭审类场景的标配</h3>
+          <p>可检索的回放文件正在取代录屏文件，自动切片与字幕让播后整理的时间大幅缩短。</p>
+        </li>
+        <li class="news-item">
+          <time datetime="2026-11-27">2026年11月27日</time>
+          <h3>低延迟连麦在本地生活直播中被频繁使用</h3>
+          <p>门店直播开始出现「探店连麦」，主播与店内员工实时对话，互动型内容比单向讲解更易留住观众。</p>
+        </li>
+        <li class="news-item">
+          <time datetime="2026-11-15">2026年11月15日</time>
+          <h3>赛事转播的轻量化趋势明显</h3>
+          <p>校园与业余联赛更看重开播速度与比分叠加，而非电影级画质，这使一体化直播软件获得空间。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="faq" class="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head" style="text-align:center;margin-left:auto;margin-right:auto;">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于在线直播视频软件的常见疑问</h2>
+        <p>整理高频问题，点击即可展开查看。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>普通笔记本能带动高清直播吗？</span>
+            <span class="q-icon" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-a">近三年发布的主流笔记本通常可以。软件会在开播前给出编码档位建议，并在检测到帧率下降时自动降码率，保证画面连续。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>直播中途断网，观众端会看到什么？</span>
+            <span class="q-icon" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-a">推流端会自动重连并短暂停留最后一帧，同时以提示层告知「主播正在恢复连接」，通常数秒内恢复，不会直接退出直播间。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>回放会保留多久？</span>
+            <span class="q-icon" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-a">默认保存三十天，可在设置中延长或导出到本地存储；课堂与赛事方案支持按课程或场次单独归档。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>一场直播能同时接入几路画面？</span>
+            <span class="q-icon" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-a">发布会导播台方案支持多达八路输入，含摄像机、手机、屏幕共享与图片源；若只需单机开播，一路摄像头即可。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>是否支持生成分享链接投放外部渠道？</span>
+            <span class="q-icon" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-a">支持。开播后可复制带参数的分享链接或二维码，嵌入公众号、社群与外链页面，访客数量在数据看板中单独统计。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="cta" aria-labelledby="ctaTitle">
+    <div class="container">
+      <div class="cta-band">
+        <h2 id="ctaTitle">准备好把下一场直播做漂亮了吗</h2>
+        <p>留下联系方式，我们会在一个工作日内安排演示，并针对你的直播场景给出设备清单与码率建议。</p>
+        <div class="cta-actions">
+          <button class="btn btn-light" type="button" id="copyLinkBtn">复制官网链接</button>
+          <a class="btn btn-ghost" href="#products">查看方案</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" aria-labelledby="footerBrand">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="#top" id="footerBrand">
+          <span class="logo-mark" aria-hidden="true">LC</span>
+          <span>在线直播视频软件</span>
+        </a>
+        <p>专注高清低延迟直播推流与多端互动，帮助品牌、机构与个人稳定开播。本页内容为产品或服务展示，具体功能以实际版本为准。</p>
+      </div>
+      <div>
+        <h4>产品能力</h4>
+        <ul>
+          <li><a href="#features">自适应码率推流</a></li>
+          <li><a href="#features">低延迟直播分发</a></li>
+          <li><a href="#features">云端录制回放</a></li>
+          <li><a href="#features">数据看板复盘</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门方案</h4>
+        <ul>
+          <li><a href="#products">电商带货直播</a></li>
+          <li><a href="#products">在线课堂直播</a></li>
+          <li><a href="#products">品牌发布会导播</a></li>
+          <li><a href="#products">赛事转播引擎</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>快速入口</h4>
+        <ul>
+          <li><a href="#flow">开播流程</a></li>
+          <li><a href="#news">行业动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#cta">预约演示</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 在线直播视频软件 · LiveCastPro</span>
+      <span>服务时间 09:00–21:00 · 400-800-2026</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" type="button" aria-label="回到顶部" id="toTop">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle = document.querySelector('.nav-toggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '收起' : '菜单';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '菜单';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 复制链接 */
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('官网链接已复制，可粘贴分享');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('官网链接已复制，可粘贴分享'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.dataset.count, 10);
+      var liked = btn.classList.toggle('liked');
+      btn.textContent = liked ? ('已赞 ' + (base + 1)) : ('赞 ' + base);
+      if(liked) showToast('已为这个方案点赞');
+    });
+  });
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var faved = btn.classList.toggle('faved');
+      btn.textContent = faved ? '已收藏' : '收藏';
+      showToast(faved ? '已收藏该方案，可在个人中心查看' : '已取消收藏');
+    });
+  });
+
+  /* 筛选 + 搜索 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .product'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var input = document.getElementById('productSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var current = 'all';
+
+  function applyFilter(){
+    var q = (input.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = (card.dataset.tags || '').toLowerCase();
+      var text = (card.textContent || '').toLowerCase();
+      var matchChip = (current === 'all') || tags.indexOf(current) !== -1;
+      var matchSearch = (!q) || tags.indexOf(q) !== -1 || text.indexOf(q) !== -1;
+      var ok = matchChip && matchSearch;
+      card.style.display = ok ? '' : 'none';
+      if(ok) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      current = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  input.addEventListener('input', applyFilter);
+  document.getElementById('resetFilter').addEventListener('click', function(){
+    input.value = '';
+    current = 'all';
+    chips.forEach(function(c){
+      var isAll = c.dataset.filter === 'all';
+      c.classList.toggle('active', isAll);
+      c.setAttribute('aria-pressed', isAll ? 'true' : 'false');
+    });
+    applyFilter();
+    showToast('已重置筛选条件');
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
